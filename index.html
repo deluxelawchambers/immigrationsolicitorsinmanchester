@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immigration Solicitors in Manchester | Deluxe Law Chambers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a3a5f;
+            --secondary-color: #f0b310;
+            --accent-color: #e63946;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .logo i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+            font-size: 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-color);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), #2c5282);
+            color: white;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(240, 179, 16, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding-right: 2rem;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .btn-primary:hover {
+            background: #d4a008;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(240, 179, 16, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .hero-icon {
+            flex: 1;
+            text-align: center;
+            animation: fadeIn 1s ease 0.6s both;
+        }
+
+        .hero-icon i {
+            font-size: 15rem;
+            color: rgba(255, 255, 255, 0.1);
+            transform: rotate(-5deg);
+        }
+
+        /* Why Choose Us Section */
+        .why-choose {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-color);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+        }
+
+        .service-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 10px 20px;
+            margin: 5px;
+            background: white;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .service-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .service-content.active {
+            display: block;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card-img {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-color), #2c5282);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+        }
+
+        .service-card-body {
+            padding: 1.5rem;
+        }
+
+        .service-card-body h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .service-card-body a {
+            color: var(--secondary-color);
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .service-card-body a:hover {
+            text-decoration: underline;
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-icon {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-icon i {
+            font-size: 10rem;
+            color: var(--primary-color);
+            opacity: 0.1;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--primary-color), #2c5282);
+            color: white;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item i {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .contact-item h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a1929;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text {
+                padding-right: 0;
+                margin-bottom: 2rem;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .about-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-icon i {
+                font-size: 8rem;
+            }
+
+            .about-icon i {
+                font-size: 6rem;
+            }
+        }
+
+        /* Mobile Navigation */
+        .mobile-nav {
+            position: fixed;
+            top: 0;
+            right: -300px;
+            width: 300px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            transition: right 0.3s ease;
+            z-index: 1001;
+            padding: 2rem;
+        }
+
+        .mobile-nav.active {
+            right: 0;
+        }
+
+        .close-menu {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+
+        .mobile-nav ul {
+            list-style: none;
+            margin-top: 3rem;
+        }
+
+        .mobile-nav ul li {
+            margin-bottom: 1.5rem;
+        }
+
+        .mobile-nav ul li a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            display: none;
+        }
+
+        .overlay.active {
+            display: block;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 60px 0;
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+            margin: 1rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .stat-label {
+            font-size: 1.2rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+
+        .testimonial-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            max-width: 350px;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 4rem;
+            color: var(--secondary-color);
+            opacity: 0.2;
+        }
+
+        .testimonial-text {
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--light-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .author-info h4 {
+            margin-bottom: 0.2rem;
+            color: var(--primary-color);
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-balance-scale"></i>
+                    Deluxe Law Chambers
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-choose">Why Choose Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="close-menu" id="close-menu">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#why-choose">Why Choose Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Immigration Solicitors in Manchester</h1>
+                    <p>Professional legal advice and representation for all your UK immigration needs. Making your journey to the UK simple, affordable, and successful.</p>
+                    <div class="hero-buttons">
+                        <a href="https://deluxelawchambers.co.uk/free-immigration-advice-uk/" class="btn btn-primary">Free Consultation</a>
+                        <a href="#services" class="btn btn-secondary">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-icon">
+                    <i class="fas fa-passport"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">Days a Week</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Our Immigration Solicitors</h2>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Experienced Immigration Lawyers</h3>
+                    <p>Our Manchester immigration solicitors have more than 10 years of experience dealing with all types of immigration cases, including complex and urgent ones.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>High Success Rate</h3>
+                    <p>99% of our clients give us 5-star reviews on Google for our commitment, expertise, and results.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Personal & Transparent Service</h3>
+                    <p>We explain every step clearly and offer fixed fees with no hidden costs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Flexible Consultations</h3>
+                    <p>Choose from in-person, phone, or online appointments — whatever suits you best.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Available 7 Days a Week</h3>
+                    <p>We're open every day, including weekends, to give you immigration advice when you need it most.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Free Initial Advice</h3>
+                    <p>Start with a free consultation to get quick answers from our immigration specialists.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Immigration Legal Services</h2>
+            </div>
+            <div class="service-tabs">
+                <button class="tab-btn active" data-tab="family">Family & Partner</button>
+                <button class="tab-btn" data-tab="work">Work & Skilled Worker</button>
+                <button class="tab-btn" data-tab="visitor">Visitor & Student</button>
+                <button class="tab-btn" data-tab="settlement">Settlement & Citizenship</button>
+                <button class="tab-btn" data-tab="appeals">Appeals & Reviews</button>
+            </div>
+            
+            <div class="service-content active" id="family">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Spouse & Partner Visas</h3>
+                            <p>Reunite with your loved ones in the UK with our expert support for Spouse Visas, Partner Visas, and Dependant Child Visas.</p>
+                            <a href="https://deluxelawchambers.co.uk/uk-family-visas/">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Family Reunion</h3>
+                            <p>We'll make sure your application is complete, accurate, and compliant with Home Office rules for family reunion visas.</p>
+                            <a href="https://deluxelawchambers.co.uk/spouse-visa-uk/">Spouse Visa Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-content" id="work">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Skilled Worker Visa</h3>
+                            <p>We handle all types of UK work visa applications, including the Skilled Worker Visa, Health & Care Worker Visa, and Global Talent Visa.</p>
+                            <a href="https://deluxelawchambers.co.uk/uk-work-visas/">Work Visa Options</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Sponsor Licence</h3>
+                            <p>Our solicitors assist employers in applying for a Sponsor Licence, helping businesses hire international talent.</p>
+                            <a href="https://deluxelawchambers.co.uk/skilled-worker-sponsor-licence/">Sponsor Licence Info</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-content" id="visitor">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Visitor Visas</h3>
+                            <p>Whether you're coming to the UK for tourism or short-term business, we can help you apply for your visa efficiently and correctly.</p>
+                            <a href="https://deluxelawchambers.co.uk/visitor-visa-requirements/">Visitor Visa Requirements</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Student Visas</h3>
+                            <p>Expert guidance for student visa applications to ensure you can study in the UK without complications.</p>
+                            <a href="https://deluxelawchambers.co.uk/study-visa-uk/">Student Visa Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-content" id="settlement">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Indefinite Leave to Remain</h3>
+                            <p>Looking to settle permanently in the UK? Our lawyers will help you apply for Indefinite Leave to Remain, ensuring all your documents and requirements are in order.</p>
+                            <a href="https://deluxelawchambers.co.uk/indefinite-leave-to-remain/">ILR Information</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-passport"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>British Citizenship</h3>
+                            <p>Our team helps clients apply for naturalisation or registration as British citizens. We make sure your application is strong, accurate, and ready for approval.</p>
+                            <a href="https://deluxelawchambers.co.uk/apply-for-british-citizenship/">Citizenship Application</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-content" id="appeals">
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Appeals & Judicial Review</h3>
+                            <p>If your immigration or visa application has been refused, our immigration appeal solicitors can help you challenge Home Office decisions.</p>
+                            <a href="https://deluxelawchambers.co.uk/how-to-challenge-uk-visa-refusal/">Challenge Refusals</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Super Priority Visa Service</h3>
+                            <p>Need a fast decision? We offer Super Priority Visa applications, where eligible clients receive a Home Office decision within 24 hours.</p>
+                            <a href="https://deluxelawchambers.co.uk/super-priority-service-visa-uk/">Priority Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Deluxe Law Chambers made my spouse visa application stress-free. Their attention to detail and clear communication throughout the process was exceptional."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Spouse Visa Client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "I had a complex work visa situation, but the team at Deluxe Law Chambers handled it professionally. I got my approval in record time!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mohammed Ali</h4>
+                            <p>Skilled Worker Visa Client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "After a visa refusal, I thought my dream of living in the UK was over. Deluxe Law Chambers successfully appealed my case. I'm now a permanent resident!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emma Wilson</h4>
+                            <p>ILR Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Deluxe Law Chambers</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3> Immigration Solicitors in Manchester</h3>
+                    <p>Founded and managed by Muhammad Usman Rasheed, a qualified solicitor with over 10 years of experience, Deluxe Law Chambers is one of the most trusted immigration law firms in Manchester.</p>
+                    <p>We specialise in UK immigration law, business immigration, appeals, and judicial reviews, and our firm is known for providing high-quality legal services with integrity and compassion.</p>
+                    <p>Although based in Stockport, Greater Manchester, our immigration solicitors assist clients across the UK and abroad through online consultations.</p>
+                    <a href="https://deluxelawchambers.co.uk/about-us/" class="btn btn-primary">Learn More About Us</a>
+                </div>
+                <div class="about-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Contact Our Immigration Solicitors</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:01614644140">0161 464 4140</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:info@deluxelawchambers.co.uk">info@deluxelawchambers.co.uk</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>Deluxe Law Chambers<br>47 School Lane, Stockport<br>Manchester, SK4 5DE</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <h3>Website</h3>
+                    <p><a href="https://www.deluxelawchambers.co.uk" target="_blank">www.deluxelawchambers.co.uk</a></p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.2rem;">We're available 7 days a week, 365 days a year for immigration advice in Manchester and across the UK.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="https://deluxelawchambers.co.uk/book-an-appointment/" class="btn btn-primary">Book an Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://deluxelawchambers.co.uk/free-immigration-advice-manchester/">Free Immigration Advice</a>
+                <a href="https://deluxelawchambers.co.uk/uk-visa-and-citizenship-application/">Visa & Citizenship Applications</a>
+                <a href="https://deluxelawchambers.co.uk/fixed-fee-immigration-lawyers/">Fixed Fee Services</a>
+                <a href="https://deluxelawchambers.co.uk/immigration-lawyers-stockport/">Immigration Lawyers Stockport</a>
+                <a href="https://deluxelawchambers.co.uk/contact-us/">Contact Us</a>
+            </div>
+            <p>&copy; 2023 Deluxe Law Chambers. All rights reserved.</p>
+            <p>Making UK Immigration Simple, Affordable, and Successful</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNav = document.getElementById('mobile-nav');
+        const closeMenu = document.getElementById('close-menu');
+        const overlay = document.getElementById('overlay');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            overlay.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+
+        overlay.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu if open
+                    mobileNav.classList.remove('active');
+                    overlay.classList.remove('active');
+                }
+            });
+        });
+
+        // Service Tabs
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const serviceContents = document.querySelectorAll('.service-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.getAttribute('data-tab');
+                
+                // Remove active class from all buttons and contents
+                tabBtns.forEach(b => b.classList.remove('active'));
+                serviceContents.forEach(c => c.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                btn.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.8s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all feature cards and service cards
+        document.querySelectorAll('.feature-card, .service-card, .testimonial-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
